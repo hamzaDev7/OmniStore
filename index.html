@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OmniStore — Modern E-Commerce for Everyday Life</title>
+<meta name="description" content="Shop premium electronics, fashion, beauty and lifestyle products at OmniStore. Fast shipping, secure checkout, easy returns.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect rx=%2222%22 width=%22100%22 height=%22100%22 fill=%22%232563EB%22/><text x=%2250%22 y=%2268%22 font-size=%2260%22 fill=%22white%22 text-anchor=%22middle%22 font-family=%22Arial%22>O</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+<body data-page="home">
+  <div id="loading-screen"><div class="loader-mark">O</div></div>
+
+  <div class="overlay-backdrop"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">O</span>
+        <span class="logo-text">Omni<span class="accent-dot">Store</span></span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="shop.html">Categories</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-open-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        </button>
+        <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          <span class="badge-count wishlist-badge">0</span>
+        </a>
+        <a href="cart.html" class="icon-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="badge-count cart-badge">0</span>
+        </a>
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <span class="knob">☀</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-left:6px;">Login</a>
+        <button class="mobile-toggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="Search for products, brands, categories..." autocomplete="off">
+      <div class="search-results" id="search-results">
+        <div class="search-empty">Start typing to search products by name or category...</div>
+      </div>
+      <button id="search-close" class="hidden">Close</button>
+    </div>
+  </div>
+
+  <div class="mobile-menu">
+    <button class="mobile-menu-close" aria-label="Close menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="shop.html">Categories</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="cart.html">Cart</a>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-badge"><span class="dot"></span> Summer Collection · Up to 40% Off</div>
+        <h1>Shop the things<br>you'll <span class="gradient-text">actually love.</span></h1>
+        <p class="hero-sub">Curated electronics, fashion, and lifestyle products — handpicked for quality, priced fairly, delivered fast.</p>
+        <div class="hero-ctas">
+          <a href="shop.html" class="btn btn-primary">Shop Now</a>
+          <a href="about.html" class="btn btn-outline">Explore OmniStore</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong class="counter" data-target="24000" data-suffix="+">0</strong><span>Happy Customers</span></div>
+          <div class="stat"><strong class="counter" data-target="480" data-suffix="+">0</strong><span>Premium Brands</span></div>
+          <div class="stat"><strong class="counter" data-target="99" data-suffix="%">0</strong><span>Satisfaction Rate</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card-main">
+          <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?w=800&q=80" alt="Featured product collection">
+        </div>
+        <div class="floating-chip chip-1">
+          <div class="chip-icon">✓</div>
+          <div><strong>Order Confirmed</strong><span>Arriving tomorrow</span></div>
+        </div>
+        <div class="floating-chip chip-2">
+          <div class="chip-icon">★</div>
+          <div><strong>4.9 / 5.0</strong><span>12,400 reviews</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BRANDS ================= -->
+  <div class="brand-strip">
+    <div class="container brand-strip-inner">
+      <span>Sonik</span><span>Novatech</span><span>Chronex</span><span>Urbanist</span><span>Strydex</span><span>Homely</span><span>Glowella</span>
+    </div>
+  </div>
+
+  <!-- ================= CATEGORIES ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Browse</span>
+        <h2>Shop by Category</h2>
+        <p>Eight curated departments, all in one place.</p>
+      </div>
+      <div class="category-grid" id="category-grid"></div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURED PRODUCTS ================= -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Handpicked</span>
+        <h2>Featured Products</h2>
+        <p>This season's standout picks from our top-rated brands.</p>
+      </div>
+      <div class="product-grid" id="featured-grid"></div>
+    </div>
+  </section>
+
+  <!-- ================= SPECIAL OFFER ================= -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="offer-banner reveal zoom">
+        <div>
+          <h3>Summer Mega Sale — Up to 40% Off</h3>
+          <p>Free shipping on orders over $100. Ends soon — grab your favorites before they're gone.</p>
+          <div class="countdown" id="countdown">
+            <div class="time-box"><strong id="cd-days">00</strong><span>Days</span></div>
+            <div class="time-box"><strong id="cd-hours">00</strong><span>Hours</span></div>
+            <div class="time-box"><strong id="cd-mins">00</strong><span>Mins</span></div>
+            <div class="time-box"><strong id="cd-secs">00</strong><span>Secs</span></div>
+          </div>
+        </div>
+        <a href="shop.html" class="btn btn-dark" style="background:#fff;color:var(--primary);">Shop the Sale</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BEST SELLERS ================= -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Loved by many</span>
+        <h2>Best Sellers</h2>
+        <p>The products our customers keep coming back for.</p>
+      </div>
+      <div class="product-grid" id="bestseller-grid"></div>
+    </div>
+  </section>
+
+  <!-- ================= LATEST PRODUCTS ================= -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Just Landed</span>
+        <h2>Latest Products</h2>
+        <p>Fresh arrivals, straight off the truck.</p>
+      </div>
+      <div class="product-grid" id="latest-grid"></div>
+    </div>
+  </section>
+
+  <!-- ================= WHY CHOOSE US ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our Promise</span>
+        <h2>Why Choose OmniStore</h2>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card reveal"><div class="feature-icon">🚚</div><h4>Free Fast Shipping</h4><p>Free delivery on all orders over $100, with express options available.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">🔒</div><h4>Secure Payments</h4><p>Bank-level encryption on every transaction, every time.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">↩</div><h4>Easy 30-Day Returns</h4><p>Not the right fit? Send it back, hassle-free, within 30 days.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">🎧</div><h4>24/7 Support</h4><p>Real humans ready to help, day or night.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Testimonials</span>
+        <h2>What Our Customers Say</h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card reveal">
+          <span class="stars">★★★★★</span>
+          <p class="testimonial-quote">"Ordered a laptop and it arrived a day early, perfectly packaged. The checkout process was seamless too."</p>
+          <div class="testimonial-author"><div class="avatar-circle">A</div><div><strong>Ayesha R.</strong><span>Verified Buyer</span></div></div>
+        </div>
+        <div class="testimonial-card reveal">
+          <span class="stars">★★★★★</span>
+          <p class="testimonial-quote">"The quality is way above what I expected for the price. My go-to store for gifts now."</p>
+          <div class="testimonial-author"><div class="avatar-circle">M</div><div><strong>Mikael T.</strong><span>Verified Buyer</span></div></div>
+        </div>
+        <div class="testimonial-card reveal">
+          <span class="stars">★★★★★</span>
+          <p class="testimonial-quote">"Customer support helped me swap a size within minutes. Genuinely impressed by the service."</p>
+          <div class="testimonial-author"><div class="avatar-circle">S</div><div><strong>Sara K.</strong><span>Verified Buyer</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NEWSLETTER ================= -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="newsletter reveal">
+        <div class="newsletter-inner">
+          <h3>Get 15% Off Your First Order</h3>
+          <p>Subscribe to our newsletter for exclusive deals and new arrivals.</p>
+          <form id="newsletter-form" class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button class="btn btn-accent" type="submit">Subscribe</button>
+          </form>
+          <div class="form-msg" id="newsletter-msg"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo"><span class="logo-mark">O</span> OmniStore</div>
+          <p>Premium products across electronics, fashion, beauty and more — curated for people who want quality without compromise.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">◎</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Shop</h5>
+          <a href="shop.html">All Products</a>
+          <a href="shop.html?category=Electronics">Electronics</a>
+          <a href="shop.html?category=Fashion">Fashion</a>
+          <a href="shop.html?category=Shoes">Shoes</a>
+          <a href="shop.html?category=Beauty">Beauty</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="about.html">About Us</a>
+          <a href="about.html">Our Team</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h5>Account</h5>
+          <a href="cart.html">Cart</a>
+          <a href="wishlist.html">Wishlist</a>
+          <a href="checkout.html">Checkout</a>
+          <a href="contact.html">Track Order</a>
+        </div>
+        <div class="footer-col">
+          <h5>Stay in the loop</h5>
+          <p>Subscribe for weekly drops and offers.</p>
+          <form id="newsletter-form-footer" onsubmit="return false;">
+            <div class="coupon-row">
+              <input type="email" placeholder="Email address" required>
+              <button class="btn btn-primary btn-sm" type="submit">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 OmniStore. All rights reserved.</span>
+        <span class="credit">Developed by <strong>Hamza</strong></span>
+        <div class="payment-icons">
+          <span>Visa</span><span>MC</span><span>PayPal</span><span>Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scroll-top" aria-label="Scroll to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+  <div id="toast-container"></div>
+
+  <script src="js/theme.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/app.js"></script>
+
+  <script>
+    // Category icons mapping
+    const CATEGORY_ICONS = {
+      "Electronics": "💻", "Fashion": "👗", "Shoes": "👟", "Furniture": "🛋",
+      "Beauty": "💄", "Sports": "🏋", "Accessories": "🎒", "Watches": "⌚"
+    };
+
+    function renderCategoryGrid() {
+      const grid = document.getElementById("category-grid");
+      if (!grid) return;
+      const categories = [...new Set(PRODUCTS.map(p => p.category))];
+      grid.innerHTML = categories.map(cat => {
+        const count = PRODUCTS.filter(p => p.category === cat).length;
+        return `
+        <a href="shop.html?category=${encodeURIComponent(cat)}" class="category-card reveal zoom">
+          <div class="category-icon">${CATEGORY_ICONS[cat] || "🛍"}</div>
+          <h4>${cat}</h4>
+          <span>${count} Products</span>
+        </a>`;
+      }).join("");
+    }
+
+    function renderHomeGrids() {
+      const featured = document.getElementById("featured-grid");
+      const bestseller = document.getElementById("bestseller-grid");
+      const latest = document.getElementById("latest-grid");
+      if (featured) featured.innerHTML = PRODUCTS.slice(0, 8).map(p => buildProductCard(p)).join("");
+      if (bestseller) bestseller.innerHTML = [...PRODUCTS].sort((a,b) => b.reviews - a.reviews).slice(0, 4).map(p => buildProductCard(p)).join("");
+      if (latest) latest.innerHTML = PRODUCTS.filter(p => p.tags.includes("new")).slice(0, 4).map(p => buildProductCard(p)).join("");
+    }
+
+    function initCountdown() {
+      const end = new Date();
+      end.setDate(end.getDate() + 3);
+      end.setHours(23, 59, 59);
+      function tick() {
+        const now = new Date();
+        let diff = Math.max(0, end - now);
+        const d = Math.floor(diff / (1000*60*60*24));
+        const h = Math.floor((diff / (1000*60*60)) % 24);
+        const m = Math.floor((diff / (1000*60)) % 60);
+        const s = Math.floor((diff / 1000) % 60);
+        const pad = n => String(n).padStart(2, "0");
+        document.getElementById("cd-days").textContent = pad(d);
+        document.getElementById("cd-hours").textContent = pad(h);
+        document.getElementById("cd-mins").textContent = pad(m);
+        document.getElementById("cd-secs").textContent = pad(s);
+      }
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderCategoryGrid();
+      renderHomeGrids();
+      initCountdown();
+      initRevealAnimations();
+      updateWishlistBadge();
+      updateCartBadge();
+    });
+  </script>
+
+</body>
+</html>
